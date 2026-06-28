@@ -1,0 +1,388 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #223;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    color: #fff;
+    padding: 60px 0 70px;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 0 0 10px;
+    font-size: 2.2rem;
+}
+
+.small-hero {
+    padding: 40px 0 52px;
+}
+
+.hero-actions {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.btn-light {
+    background: #fff;
+    color: #1d4ed8;
+}
+
+.btn-outline {
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.dashboard-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    padding: 32px 0 18px;
+}
+
+.summary-card {
+    padding: 20px;
+    border-radius: 16px;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.summary-blue {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.summary-green {
+    background: linear-gradient(135deg, #059669, #10b981);
+}
+
+.summary-gray {
+    background: linear-gradient(135deg, #475569, #64748b);
+}
+
+.summary-label {
+    margin: 0 0 8px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.9;
+}
+
+.summary-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.6rem;
+}
+
+.summary-text {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+}
+
+.quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sub-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 24px;
+    padding: 16px 0 48px;
+}
+
+.card {
+    background: #fff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.intro {
+    color: #64748b;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.two-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input, select, textarea, button {
+    font: inherit;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.alert {
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.alert.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alert.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.income-card {
+    background: linear-gradient(135deg, #fef3c7, #fff7ed);
+}
+
+.income-summary {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 16px;
+    align-items: start;
+}
+
+.income-label {
+    margin: 0 0 4px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #92400e;
+    font-weight: 700;
+}
+
+.income-value {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #b45309;
+}
+
+.income-note {
+    margin: 6px 0 0;
+    color: #7c2d12;
+}
+
+.income-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.action-section {
+    padding: 8px 0 24px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.action-btn-blue {
+    background: #2563eb;
+}
+
+.action-btn-orange {
+    background: #f59e0b;
+}
+
+.form-page-card,
+.income-page-card {
+    max-width: 760px;
+    margin: 0 auto 32px;
+}
+
+.qr-card {
+    text-align: center;
+    margin: 0 auto 24px;
+    max-width: 460px;
+}
+
+.qr-wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 16px 0;
+}
+
+.qr-image {
+    width: 220px;
+    height: 220px;
+    border: 8px solid #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.request-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.request-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.request-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-badge {
+    padding: 5px 9px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.status-badge.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-badge.disetujui {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-badge.ditolak {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-badge.hadir {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-badge.izin {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-badge.sakit {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-badge.alpha {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.meta {
+    color: #64748b;
+    font-size: 0.92rem;
+}
+
+.empty-state {
+    color: #64748b;
+}
+
+.track-box,
+.admin-login,
+.admin-panel {
+    margin-top: 12px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: top;
+}
+
+.form-inline {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 800px) {
+    .dashboard-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .two-cols {
+        grid-template-columns: 1fr;
+    }
+
+    .income-summary {
+        grid-template-columns: 1fr;
+    }
+}

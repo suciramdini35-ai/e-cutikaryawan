@@ -1,0 +1,31 @@
+[
+    {
+        "nama": "suci",
+        "jabatan": "supervisor",
+        "departemen": "a",
+        "tanggal_mulai": "2026-06-28",
+        "tanggal_selesai": "2026-06-30",
+        "jenis_cuti": "Sakit",
+        "alasan": "sakit",
+        "atasan": "nabila",
+        "submitted_at": "28-06-2026 14:55:27",
+        "status": "Disetujui",
+        "catatan": "Disetujui oleh admin",
+        "updated_at": "28-06-2026 15:08:51"
+    },
+    {
+        "request_id": "CT-20260628-0002",
+        "nama": "nabila",
+        "jabatan": "manajer",
+        "departemen": "B",
+        "tanggal_mulai": "2026-06-28",
+        "tanggal_selesai": "2026-06-30",
+        "jenis_cuti": "Sakit",
+        "alasan": "sakit",
+        "atasan": "suci",
+        "status": "Disetujui",
+        "catatan": "",
+        "submitted_at": "28-06-2026 15:10:15",
+        "updated_at": "28-06-2026 15:10:32"
+    }
+]
